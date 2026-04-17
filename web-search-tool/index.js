@@ -10,7 +10,7 @@ try {
   const messages = [
     {
       role: 'system',
-      content: `You are a helpfull assistant. Your task is to answer the questions. 
+      content: `You are a helpful assistant. Your task is to answer the questions. 
          You have access to the following tools:
          1) webSearch({query}: {query: string}) This function can be used to fetch the latest results from the web for a given query.
          `,
@@ -48,8 +48,8 @@ try {
                     description: 'The search query to search the web',
                   },
                 },
+                required: ['query'],
               },
-              required: ['query'],
             },
           },
         ],
